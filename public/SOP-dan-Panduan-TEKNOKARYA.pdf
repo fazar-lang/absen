@@ -1,0 +1,271 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 2595 >>
+stream
+BT
+/F2 14 Tf
+1 0 0 1 48 785 Tm
+(BUKU PANDUAN & SOP SISTEM ABSENSI DIGITAL) Tj
+/F1 9.8 Tf
+1 0 0 1 48 765 Tm
+(TEKNOKARYA - Edisi Pembaruan Kartu NISN Permanen & Shift Kelas) Tj
+/F1 9.8 Tf
+1 0 0 1 48 748.5 Tm
+(=======================================================================) Tj
+/F1 9.8 Tf
+1 0 0 1 48 732 Tm
+() Tj
+/F2 11.5 Tf
+1 0 0 1 48 715.5 Tm
+(BAB 1. STANDAR OPERASIONAL PROSEDUR \(SOP\) GERBANG SEKOLAH) Tj
+/F1 9.8 Tf
+1 0 0 1 48 699 Tm
+(-----------------------------------------------------------------------) Tj
+/F1 9.8 Tf
+1 0 0 1 48 682.5 Tm
+(1. Pembukaan Gerbang Pagi \(Mode Otomatis / Khusus Masuk\):) Tj
+/F1 9.8 Tf
+1 0 0 1 48 666 Tm
+(   - Petugas membuka halaman /scan dan memastikan status Pemindai Aktif.) Tj
+/F1 9.8 Tf
+1 0 0 1 48 649.5 Tm
+(   - Gunakan mode 'Otomatis' untuk jadwal harian normal \(sistem otomatis) Tj
+/F1 9.8 Tf
+1 0 0 1 48 633 Tm
+(     menyesuaikan batas jam masuk dan jam pulang per shift kelas siswa\).) Tj
+/F1 9.8 Tf
+1 0 0 1 48 616.5 Tm
+(   - Gunakan mode 'Khusus Masuk' saat antrean pagi padat agar siswa yang) Tj
+/F1 9.8 Tf
+1 0 0 1 48 600 Tm
+(     tidak sengaja memindai 2 kali mendapat keterangan 'Sudah Absen Masuk'.) Tj
+/F1 9.8 Tf
+1 0 0 1 48 583.5 Tm
+() Tj
+/F1 9.8 Tf
+1 0 0 1 48 567 Tm
+(2. Prosedur Pemulangan Lebih Awal \(Mode Pulang Awal Resmi\):) Tj
+/F1 9.8 Tf
+1 0 0 1 48 550.5 Tm
+(   - Jika sekolah mengadakan Rapat Dewan Guru atau agenda khusus, petugas) Tj
+/F1 9.8 Tf
+1 0 0 1 48 534 Tm
+(     menekan tombol 'Pulang Awal' lalu memilih alasan resmi di jendela) Tj
+/F1 9.8 Tf
+1 0 0 1 48 517.5 Tm
+(     konfirmasi sebelum memindai kartu pulang siswa.) Tj
+/F1 9.8 Tf
+1 0 0 1 48 501 Tm
+(   - Seluruh catatan pulang awal terekam resmi pada laporan Admin & Guru.) Tj
+/F1 9.8 Tf
+1 0 0 1 48 484.5 Tm
+() Tj
+/F1 9.8 Tf
+1 0 0 1 48 468 Tm
+(3. Pilihan Metode Pemindaian & Perangkat yang Didukung:) Tj
+/F1 9.8 Tf
+1 0 0 1 48 451.5 Tm
+(   - Alat Scanner \(USB / Bluetooth\): Gunakan scanner 2D Imager \(baca QR\).) Tj
+/F1 9.8 Tf
+1 0 0 1 48 435 Tm
+(   - Kamera HP / Laptop: Arahkan QR kartu pada jarak 15-30 cm dari lensa.) Tj
+/F1 9.8 Tf
+1 0 0 1 48 418.5 Tm
+(   - Cari Manual: Digunakan jika siswa lupa membawa kartu pelajar NISN.) Tj
+/F1 9.8 Tf
+1 0 0 1 48 402 Tm
+() Tj
+/F1 9.8 Tf
+1 0 0 1 48 385.5 Tm
+(4. Jadwal Shift Kelas \(Pagi & Siang\):) Tj
+/F1 9.8 Tf
+1 0 0 1 48 369 Tm
+(   - Setiap kelas memiliki aturan jam masuk dan jam pulang tersendiri.) Tj
+/F1 9.8 Tf
+1 0 0 1 48 352.5 Tm
+(   - Siswa Shift Pagi yang pulang siang hari tidak akan bentrok dengan) Tj
+/F1 9.8 Tf
+1 0 0 1 48 336 Tm
+(     siswa Shift Siang yang baru memindai absen masuk di jam berdekatan.) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 2272 >>
+stream
+BT
+/F2 14 Tf
+1 0 0 1 48 785 Tm
+(BAB 2. PANDUAN ADMIN TATA USAHA \(TU\) & KARTU NISN PERMANEN) Tj
+/F1 9.8 Tf
+1 0 0 1 48 765 Tm
+(=======================================================================) Tj
+/F1 9.8 Tf
+1 0 0 1 48 748.5 Tm
+() Tj
+/F1 9.8 Tf
+1 0 0 1 48 732 Tm
+(1. Input & Impor Massal Data Siswa Anti-Duplikat \(CSV\):) Tj
+/F1 9.8 Tf
+1 0 0 1 48 715.5 Tm
+(   - Kolom utama identitas siswa menggunakan NISN \(10 digit angka\).) Tj
+/F1 9.8 Tf
+1 0 0 1 48 699 Tm
+(   - Tersedia 2 pilihan mode unggah CSV di menu Data Siswa:) Tj
+/F1 9.8 Tf
+1 0 0 1 48 682.5 Tm
+(     a\) Tambah & Perbarui \(Aman\): Menambah siswa baru & memperbarui data) Tj
+/F1 9.8 Tf
+1 0 0 1 48 666 Tm
+(        siswa lama tanpa menonaktifkan siswa lain \(otomatis menyamakan) Tj
+/F1 9.8 Tf
+1 0 0 1 48 649.5 Tm
+(        NISN meski angka 0 di depan terpotong oleh Excel\).) Tj
+/F1 9.8 Tf
+1 0 0 1 48 633 Tm
+(     b\) Sinkronisasi Penuh: Menyelaraskan seluruh siswa aktif sesuai file) Tj
+/F1 9.8 Tf
+1 0 0 1 48 616.5 Tm
+(        CSV terbaru dan mengarsipkan siswa yang sudah keluar/pindah.) Tj
+/F1 9.8 Tf
+1 0 0 1 48 600 Tm
+() Tj
+/F1 9.8 Tf
+1 0 0 1 48 583.5 Tm
+(2. Pengaturan Kelola Kelas & Jadwal Shift \(/admin/students\):) Tj
+/F1 9.8 Tf
+1 0 0 1 48 567 Tm
+(   - Buka tombol 'Kelola Kelas' untuk mengatur jam masuk & pulang per kelas.) Tj
+/F1 9.8 Tf
+1 0 0 1 48 550.5 Tm
+(   - Ubah / Gabung Kelas: Mengganti nama kelas atau menyatukan kelas ganda.) Tj
+/F1 9.8 Tf
+1 0 0 1 48 534 Tm
+(   - Luluskan Siswa: Mengarsipkan siswa kelas akhir dengan aman.) Tj
+/F1 9.8 Tf
+1 0 0 1 48 517.5 Tm
+(   - Hapus Kelas: Hanya dapat dilakukan pada kelas kosong \(0 siswa\) agar) Tj
+/F1 9.8 Tf
+1 0 0 1 48 501 Tm
+(     relasi data siswa dan riwayat absensi lama tetap terlindungi.) Tj
+/F1 9.8 Tf
+1 0 0 1 48 484.5 Tm
+() Tj
+/F1 9.8 Tf
+1 0 0 1 48 468 Tm
+(3. Cetak Kartu Pelajar & Absensi NISN Permanen:) Tj
+/F1 9.8 Tf
+1 0 0 1 48 451.5 Tm
+(   - Standar kartu menggunakan Kode QR Besar berisi NISN permanen) Tj
+/F1 9.8 Tf
+1 0 0 1 48 435 Tm
+(     sehingga 1x cetak berlaku sampai siswa lulus \(tidak perlu cetak ulang) Tj
+/F1 9.8 Tf
+1 0 0 1 48 418.5 Tm
+(     setiap kenaikan kelas\). Opsi tampilkan kelas bersifat opsional.) Tj
+/F1 9.8 Tf
+1 0 0 1 48 402 Tm
+(   - Unggah foto massal menggunakan nama file sesuai nomor NISN siswa.) Tj
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 1537 >>
+stream
+BT
+/F2 14 Tf
+1 0 0 1 48 785 Tm
+(BAB 3. PANDUAN WALI KELAS & PORTAL ORANG TUA) Tj
+/F1 9.8 Tf
+1 0 0 1 48 765 Tm
+(=======================================================================) Tj
+/F1 9.8 Tf
+1 0 0 1 48 748.5 Tm
+() Tj
+/F1 9.8 Tf
+1 0 0 1 48 732 Tm
+(1. Dasbor Guru & Wali Kelas \(/dashboard\):) Tj
+/F1 9.8 Tf
+1 0 0 1 48 715.5 Tm
+(   - Memantau rekap kehadiran harian dan bulanan secara real-time.) Tj
+/F1 9.8 Tf
+1 0 0 1 48 699 Tm
+(   - Menyetujui atau menolak pengajuan Izin / Sakit dari orang tua.) Tj
+/F1 9.8 Tf
+1 0 0 1 48 682.5 Tm
+(   - Mengunduh laporan absensi resmi ke format Excel \(.xlsx\).) Tj
+/F1 9.8 Tf
+1 0 0 1 48 666 Tm
+() Tj
+/F1 9.8 Tf
+1 0 0 1 48 649.5 Tm
+(2. Portal Monitoring Orang Tua \(/ortu\):) Tj
+/F1 9.8 Tf
+1 0 0 1 48 633 Tm
+(   - Orang tua masuk menggunakan NISN anak dan 4 digit akhir nomor) Tj
+/F1 9.8 Tf
+1 0 0 1 48 616.5 Tm
+(     WhatsApp yang terdaftar pada data sekolah.) Tj
+/F1 9.8 Tf
+1 0 0 1 48 600 Tm
+(   - Menampilkan foto siswa, kelas, jadwal shift jam masuk-pulang kelas,) Tj
+/F1 9.8 Tf
+1 0 0 1 48 583.5 Tm
+(     status nomor WhatsApp terdaftar, jam scan hari ini, ringkasan 14) Tj
+/F1 9.8 Tf
+1 0 0 1 48 567 Tm
+(     hari terakhir, serta formulir pengajuan izin/sakit daring.) Tj
+/F1 9.8 Tf
+1 0 0 1 48 550.5 Tm
+() Tj
+/F1 9.8 Tf
+1 0 0 1 48 534 Tm
+(3. Layanan Bantuan & Aktivasi Perangkat TEKNOKARYA:) Tj
+/F1 9.8 Tf
+1 0 0 1 48 517.5 Tm
+(   - Hubungi WhatsApp Developer Resmi: +62 878-1094-5837) Tj
+/F1 9.8 Tf
+1 0 0 1 48 501 Tm
+(   - Hak Cipta Sistem Informasi Absensi Digital Sekolah - TEKNOKARYA) Tj
+ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000128 00000 n 
+0000000198 00000 n 
+0000000273 00000 n 
+0000002920 00000 n 
+0000003056 00000 n 
+0000005380 00000 n 
+0000005516 00000 n 
+0000007105 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+7242
+%%EOF

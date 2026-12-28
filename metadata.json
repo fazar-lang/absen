@@ -1,0 +1,5 @@
+{
+  "name": "Sistem Absensi Sekolah | TEKNOKARYA",
+  "description": "Platform Absensi Digital Multi-Sekolah dengan Pemindai Kamera & QR",
+  "requestFramePermissions": ["camera"]
+}
